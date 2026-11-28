@@ -661,6 +661,17 @@ body, .gradio-container {
 .gradio-container textarea::placeholder {
     color: #82a8ca;
 }
+
+.gradio-container .avatar-container:has(img[alt="bot avatar"]) {
+    width: 64px;
+    height: 64px;
+}
+
+.gradio-container .avatar-container img[alt="bot avatar"] {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 """
 
 theme_colors = {
