@@ -85,6 +85,18 @@ testing for ServiceNow application implementation. Have trained and mentored
 manual testers to perform effective testing and trained testers in Automation.  
 Eliminated manual testing and reduced regression testing time from 1 week to 1 day and introduced exploratory testing to improve quality of the product.
 
+Dell Technologies
+Title: Contract Test Lead / Project Manager
+Mar 2012 - Mar 2013 · 1 yr 1 mo
+Nashua · On-site
+Led the testing effort for an internal service-based web application coordinated releases
+
+Bridgewater Associates
+Title: Sr Test Lead
+Jul 2011 - Feb 2012 · 8 mos
+Westport, Connecticut, United States · On-site
+1. Worked as the point of contact & Lead quality engineer for Proactis application.(Internal procurement application).
+2. Tested integrations to proactis application.
 
 GENCO, A FedEx Company
 Title: Sr Test Lead - Consultant
@@ -137,6 +149,16 @@ IBM Enterprise Design Thinking Practitioner
 Technical Skills:
 AI & Automation: Agentic AI, Generative AI, GitHub Copilot, TravAI, Playwright, pytest, Selenium, Gauge, Taiko, WATIR, Tool calling (AI - Python)D,CI/CD, Agile, Scrum, AWS, Databricks, Guidewire, ServiceNow, Informatica, 
 Java, Python, .Net, React, Angular, SQL, SQL Server, MongoDB, Dynatrace, JMeter, Mountebank-Service Virtualization
+
+Work Status and Goals:
+I am authorized to work in the United States as I am a permanent resident.I don't require sponsorship for employment.I am currently working in Greater Hartford.
+I am open to both full-time and contract opportunities that align with my skills and career goals. I prefer remote work arrangements. 
+I am open to hybrid and on-site opportunities as well.
+If you are interested in knowing about my compensation expectations, please feel free to reach out to me directly by leaving your email address and contact details or 
+by reaching out through the LinkedIn profile inbox.
+Currently employed and actively seeking opportunities to leverage my skills in AI, automation, and software development.
+My goal is to contribute to innovative projects that drive technological advancements and deliver impactful solutions.
+
 """
 
 document_addl_hobbies_info = """
